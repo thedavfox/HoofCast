@@ -1,0 +1,11 @@
+{
+  "observations": 415,
+  "target": "outcome_activity_not_stationary",
+  "holdout_mae": 0.09028263429767015,
+  "holdout_rmse": 0.2133489910980131,
+  "raw_predictions_outside_0_1": 7,
+  "development_holdout_overlapping_ids": 0,
+  "part1_mean_five_fold_mae": 0.09238114108077564,
+  "part1_mean_five_fold_rmse": 0.2168432270471273,
+  "part1_pooled_oof_rmse": 0.21738523992943676
+}
