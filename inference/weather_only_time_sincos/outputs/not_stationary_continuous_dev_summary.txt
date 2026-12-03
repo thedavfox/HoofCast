@@ -1,0 +1,37 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.079
+Model:                            OLS   Adj. R-squared:                  0.073
+Method:                 Least Squares   F-statistic:                     12.87
+Date:                Wed, 02 Dec 2026   Prob (F-statistic):           9.74e-24
+Time:                        17:26:56   Log-Likelihood:                 165.02
+No. Observations:                1660   AIC:                            -306.0
+Df Residuals:                    1648   BIC:                            -241.1
+Df Model:                          11                                         
+Covariance Type:            nonrobust                                         
+===============================================================================================================
+                                                  coef    std err          t      P>|t|      [0.025      0.975]
+---------------------------------------------------------------------------------------------------------------
+const                                           1.1169      0.199      5.625      0.000       0.727       1.506
+weather_temperature_c                          -0.0053      0.005     -1.035      0.301      -0.015       0.005
+weather_relative_humidity_pct                  -0.0014      0.002     -0.864      0.388      -0.004       0.002
+weather_precipitation_mm_prior_hour             0.0174      0.042      0.412      0.680      -0.065       0.100
+weather_cloud_cover_pct                        -0.0003      0.000     -1.261      0.208      -0.001       0.000
+weather_shortwave_radiation_w_m2_prior_hour    -0.0001   5.17e-05     -2.815      0.005      -0.000   -4.42e-05
+weather_wind_speed_10m_kmh                      0.0028      0.003      0.821      0.412      -0.004       0.009
+weather_wind_gusts_10m_kmh                     -0.0006      0.002     -0.268      0.789      -0.005       0.004
+wind_direction_sin                              0.0028      0.016      0.168      0.867      -0.029       0.035
+wind_direction_cos                              0.0048      0.008      0.583      0.560      -0.011       0.021
+time_of_day_sin                                -0.0074      0.015     -0.507      0.612      -0.036       0.021
+time_of_day_cos                                -0.1310      0.017     -7.933      0.000      -0.163      -0.099
+==============================================================================
+Omnibus:                      851.078   Durbin-Watson:                   1.992
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):             4349.351
+Skew:                          -2.488   Prob(JB):                         0.00
+Kurtosis:                       9.175   Cond. No.                     1.15e+04
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The condition number is large, 1.15e+04. This might indicate that there are
+strong multicollinearity or other numerical problems.
